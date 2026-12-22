@@ -40,7 +40,7 @@
   main { max-width: 680px; margin: 0 auto; padding: 32px 20px 80px; }
   header { display: flex; align-items: center; gap: 10px; margin-bottom: 48px; }
   header a { display: flex; align-items: center; gap: 10px; color: var(--text); text-decoration: none; font-weight: 600; letter-spacing: -0.01em; }
-  header svg { width: 28px; height: 28px; }
+  header svg { width: 32px; height: 32px; }
   h1 { font-size: 34px; line-height: 1.15; font-weight: 600; letter-spacing: -0.025em; margin: 0 0 16px; text-wrap: balance; }
   h2 { font-size: 20px; line-height: 1.3; font-weight: 600; letter-spacing: -0.01em; margin: 40px 0 12px; }
   p, ul { margin: 0 0 16px; }
@@ -65,10 +65,42 @@
 </head>
 <body>
 <main>
-  <header><a href="../"><svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256"><rect x="13" y="66" width="38" height="124" rx="15" fill="#5EF2B5"/><rect x="67" y="66" width="38" height="124" rx="15" fill="#5EF2B5"/><rect x="121" y="66" width="38" height="124" rx="15" fill="#5EF2B5"/><path fill="#A3ABB6" fill-rule="evenodd" transform="rotate(15 196 190)" d="M192 66h8a15 15 0 0 1 15 15v94a15 15 0 0 1 -15 15h-8a15 15 0 0 1 -15 -15v-94a15 15 0 0 1 15 -15ZM192 77h8a4 4 0 0 1 4 4v94a4 4 0 0 1 -4 4h-8a4 4 0 0 1 -4 -4v-94a4 4 0 0 1 4 -4Z"/></svg>
+  <header><a href="../"><svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024">
+
+<defs>
+ <linearGradient id="bg" x1="0" y1="0" x2="0.35" y2="1"><stop offset="0" stop-color="#86F8CB"/><stop offset="1" stop-color="#2CCB8C"/></linearGradient>
+ <radialGradient id="glow" cx="0.3" cy="0.18" r="0.8"><stop offset="0" stop-color="#fff" stop-opacity=".28"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></radialGradient>
+ <linearGradient id="wall" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#B5EBD3"/><stop offset=".5" stop-color="#D3F5E6"/><stop offset="1" stop-color="#93DCBC"/></linearGradient>
+ <linearGradient id="top" x1="0.2" y1="0" x2="0.8" y2="1"><stop offset="0" stop-color="#FFFFFF"/><stop offset="1" stop-color="#E2F8EE"/></linearGradient>
+ <linearGradient id="lid" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#D6F1E4"/><stop offset=".35" stop-color="#EDFBF4"/><stop offset="1" stop-color="#FAFFFC"/></linearGradient>
+ <linearGradient id="ink" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#34404D"/><stop offset=".5" stop-color="#151B22"/><stop offset="1" stop-color="#0A0E12"/></linearGradient>
+ <filter id="cast" x="-40%" y="-40%" width="180%" height="190%"><feGaussianBlur stdDeviation="34"/></filter>
+ <filter id="blur8"><feGaussianBlur stdDeviation="8"/></filter>
+ <filter id="blur4"><feGaussianBlur stdDeviation="4"/></filter>
+ <clipPath id="tile"><rect width="1024" height="1024" rx="230"/></clipPath>
+</defs>
+<g clip-path="url(#tile)">
+<rect width="1024" height="1024" fill="url(#bg)"/><rect width="1024" height="1024" fill="url(#glow)"/>
+<ellipse cx="530" cy="580" rx="350" ry="330" fill="#0B5F3F" opacity=".42" filter="url(#cast)"/>
+<ellipse cx="516" cy="534" rx="344" ry="336" fill="#0B5F3F" opacity=".35" filter="url(#blur8)"/>
+<circle cx="512" cy="524" r="340" fill="url(#wall)"/>
+<circle cx="512" cy="488" r="340" fill="url(#top)"/>
+<circle cx="512" cy="488" r="338" fill="none" stroke="#fff" stroke-width="4" opacity=".9"/>
+<circle cx="512" cy="488" r="236" fill="url(#lid)"/>
+<path d="M278.0,488.0 A234,234 0 0 1 746.0,488.0" fill="none" stroke="#9CCFB7" stroke-width="10" opacity=".55" filter="url(#blur4)"/>
+<path d="M745.4,529.2 A237,237 0 0 1 278.6,529.2" fill="none" stroke="#fff" stroke-width="5"/>
+<circle cx="512" cy="488" r="288" fill="none" stroke="#CDEFDF" stroke-width="48"/>
+<path d="M512.0,200.0 A288,288 0 1 1 233.8,562.5" fill="none" stroke="url(#ink)" stroke-width="48" stroke-linecap="round"/>
+<g transform="rotate(-20 512 488)">
+ <rect x="374" y="446" width="296" height="136" rx="68" fill="#0B5F3F" opacity=".30" filter="url(#blur8)"/>
+ <rect x="364" y="420" width="296" height="136" rx="68" fill="url(#ink)"/>
+ <rect x="412" y="442" width="160" height="30" rx="15" fill="#fff" opacity=".16" filter="url(#blur4)"/>
+</g>
+</g>
+</svg>
 Pouch Shift</a></header>
   <h1>Pouch Shift Terms of Use</h1>
-<p><strong>Effective date:</strong> [LAUNCH DATE]</p>
+<p><strong>Effective date:</strong> December 22, 2026</p>
 <p>These terms are an agreement between you and Noja Designs ("we", "us") about your use of the Pouch Shift app (the "App"). By downloading or using the App, you agree to these terms. If you do not agree, do not use the App.</p>
 <h2>1. What Pouch Shift is, and what it is not</h2>
 <p>Pouch Shift is a self-tracking tool intended to support nicotine reduction goals. It helps you record nicotine pouch use, follow a reduction plan you choose, and see your progress.</p>
